@@ -1,4 +1,4 @@
-zeep==1.1.0
+zeep==5.0.0
 pytz==2018.9
 git+https://github.com/tm-softworks/rakuten-ws@python3.10
 git+https://github.com/gruns/orderedmultidict
